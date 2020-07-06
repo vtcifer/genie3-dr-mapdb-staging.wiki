@@ -3,7 +3,7 @@ This page covers the style guide for commit/pull requests, updates to mapsdb fil
 
 
 ## Commit and Pull Request Guidelines
-* All commits and pull request should at a minimum include which maps were changes (filename) and list what was changed in that map.
+* All commits and pull request should at a minimum include which maps were changed (filename) and list what was changed in those maps.
 * All changes to mapdb files should follow the below listed Map Guidelines
 
 

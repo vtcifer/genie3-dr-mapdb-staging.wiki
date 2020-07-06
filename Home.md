@@ -19,6 +19,13 @@ _Map archive will not be available until first commit to this repository has bee
 
 ***
 
+### I want to be notified of updates
+
+If you want to be notified of updates, you can watch this repository by selecting the "watch" option in the top right of the page, and selecting the appropriate option.  You will receive emails from github based on your selection.
+
+You will need to have a GitHub account prior to being able watch this repository. Registration instructions can be found in the [GitHub Docs](https://docs.github.com/en/github/getting-started-with-github/signing-up-for-github).
+
+
 ### I want to submit error reports
 If you just want to alert the team that helps maintain this repository or changes/errors, you can do this by [submitting an issue](https://github.com/vtcifer/genie3-dr-mapdb/issues). 
 

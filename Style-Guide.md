@@ -168,19 +168,21 @@ The pipe (|) means or. So if it says "Shrine1-01|Tamsine," you can type #goto Sh
 Please use the HEX CODES to ensure maximum compatibility.  Named colors should NOT be used, and should be replaced with their hex RGB representation prior to commit/PR.
 
 #### Ranik-Based Colors
-| Red     | (#FF0000) | room where you can purchase an item                                                  |
-|---------|-----------|--------------------------------------------------------------------------------------|
-| Lime    | (#00FF00) | other room of economic interest (bank teller, exchange, loot buyers, services, etc.) |
-| Yellow  | (#FFFF00) | stat training room                                                                   |
-| Fuchsia | (#FF00FF) | throughpoint, portal, or transport                                                   |
-| Aqua    | (#00FFFF) | PC housing                                                                           |
-| Blue    | (#0000FF) | water room (swimming required)                                                       |
-| Navy    | (#000080) | underwater room (drowning possible)                                                  |
-| Sienna  | (#993300) | mining room                                                                          |
+|Color Name  | Hex color |Type of room                                                                          |
+|------------|-----------|--------------------------------------------------------------------------------------|
+| Red        | (#FF0000) | room where you can purchase an item                                                  |
+| Lime       | (#00FF00) | other room of economic interest (bank teller, exchange, loot buyers, services, etc.) |
+| Yellow     | (#FFFF00) | stat training room                                                                   |
+| Fuchsia    | (#FF00FF) | throughpoint, portal, or transport                                                   |
+| Aqua       | (#00FFFF) | PC housing                                                                           |
+| Blue       | (#0000FF) | water room (swimming required)                                                       |
+| Navy       | (#000080) | underwater room (drowning possible)                                                  |
+| Sienna     | (#993300) | mining room                                                                          |
 
 #### Additional Colors
-| Sand       | (#C2B280) | Ranger trailhead                         |
+|Color Name  | Hex color |Type of room                              |
 |------------|-----------|------------------------------------------|
+| Sand       | (#C2B280) | Ranger trailhead                         |
 | Orange     | (#FF8000) | guildleader                              |
 | Amber      | (#FFBF00) | roundtime or other non-swimming obstacle |
 | Olive      | (#808000) | Kraelyst travel script start point       |

@@ -169,7 +169,6 @@ Please use the HEX CODES to ensure maximum compatibility.  Named colors should N
 
 #### Ranik-Based Colors
 | Red     | (#FF0000) | room where you can purchase an item                                                  |
-|---------|-----------|--------------------------------------------------------------------------------------|
 | Lime    | (#00FF00) | other room of economic interest (bank teller, exchange, loot buyers, services, etc.) |
 | Yellow  | (#FFFF00) | stat training room                                                                   |
 | Fuchsia | (#FF00FF) | throughpoint, portal, or transport                                                   |
@@ -180,7 +179,6 @@ Please use the HEX CODES to ensure maximum compatibility.  Named colors should N
 
 #### Additional Colors
 | Sand       | (#C2B280) | Ranger trailhead                         |
-|------------|-----------|------------------------------------------|
 | Orange     | (#FF8000) | guildleader                              |
 | Amber      | (#FFBF00) | roundtime or other non-swimming obstacle |
 | Olive      | (#808000) | Kraelyst travel script start point       |

@@ -16,8 +16,14 @@ Failure to follow these two guidelines will mean a pull request will be rejected
 ## Map Guidelines
 
 ### Layout Guidelines
+As with many guidelines, "wherever possible" really ought to be tacked on to the end of every rule, since there will undoubtedly be exceptions. 
 
-TBD
+1. Except for interior buildings, standard node spacing (default spacing at standard zoom using snap to grid) or larger should be used
+1. Map paths should not be broken up/hidden (like how Shard west gate was), except for when there is insufficient surrounding space (see Shard Greater Tower and areas like it)
+1. Arcs should not cross over other nodes or other arcs
+1. Arcs for cardinal directions should follow the direction in a straight line
+1. All nodes should be on Level 0, except for secret areas (ex: Necromancer Guild locations).
+
 
 ### \#goto label conventions
 

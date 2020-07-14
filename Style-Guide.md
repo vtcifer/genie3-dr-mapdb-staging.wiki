@@ -51,9 +51,6 @@ Item shops are #goto labeled with their official names and by the NPCs who run t
 | Clothing         |                        |
 | Deeds            | mining deeds           |
 | Fletching        | supplies for fletching |
-| Forging Books    |                        |
-| Forging Supplies |                        |
-| Forging Tools    |                        |
 | General          | general store          |
 | Herbs            |                        |
 | Jewelry          | not the gem buyer      |
@@ -63,6 +60,27 @@ Item shops are #goto labeled with their official names and by the NPCs who run t
 | Tack             | horse gear             |
 | Tannery          | not the bundle buyer   |
 | Weapons          |                        |
+
+#### Crafting Services
+
+Rooms associated with various crafts and supplies for those crafts.
+Use the exp lore name, not a sub discipline, (Alchemy, Enchanting, Engineering, Forging, Outfitting)
+Number duplicate rooms sequentially starting with lowest room number as 1  
+
+| Label             | Details                                                              |
+|-------------------|----------------------------------------------------------------------|
+| (craft) Clerk     | clerk where tools are stored/repaired, eg: Outfitting clerk          |
+| (craft) Supplies  | craft consumables (nuggets/herbs/leather/etc), eg: Alchemy Supplies  |
+| (craft) Parts     | craft miscillanous parts (cord/padding/etc)                          |
+| (craft) Books     | craft bookstore, eg: Enchanting Books                                |
+| (craft) Tools     | craft tools store, eg: Forging Books                                 |
+| (craft) Prestige  | craft prestige board, eg: Engineering Prestige                       |
+| Spinning Wheel#   | Room with spinning wheel                                             |
+| Loom#             | Room with loom                                                       |
+| Grinder#          | Room with herb grinder                                               |
+| Press#            | Room with herb press                                                 |
+| Forge#            | Room with anvil                                                      |
+| Crucible#         | Room with crucible for mixing metal                                  |
 
 #### Other Services
 
@@ -105,6 +123,17 @@ Stat Training are labeled based on the full stat name, ex: Intelligence
 | Citizenship | where to change citizenship               |
 | Depart      | rooms to which players depart after death |
 | Favors      | favor orbs                                |
+
+
+#### Other Points of Interest
+
+
+| Label         | Details                                                              |
+|---------------|----------------------------------------------------------------------|
+| RT-Start-End  | Use the lettercodes in CAPS from the scout holding room, eg: RT-D-K  |
+| RTp##         | Use the province and number code form the wiki, eg: RTZ11            |
+| RTpCache      | Ranger Cache, eg: RTZCache                                           | 
+
 
 #### Shrine #goto Labels
 The pipe (|) means or. So if it says "Shrine1-01|Tamsine," you can type #goto Shrine1-01 or #goto Tamsine.

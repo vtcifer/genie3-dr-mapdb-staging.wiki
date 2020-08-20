@@ -98,7 +98,11 @@ Service shops are #goto labeled with their official names and by the NPCs who ru
 
 ### Guilds
 
+Huilf
+
 Guildleaders are labeled GL [Guild]. The guildleader's name is used as an alternate label.
+
+Renown Scrolls are labeled RS [Guild] where they exist.
 
 #### Stat Training
 

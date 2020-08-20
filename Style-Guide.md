@@ -90,7 +90,7 @@ Service shops are #goto labeled with their official names and by the NPCs who ru
 |----------------------|------------------------|
 | Bundles              | the bundle buyer       |
 | Gems                 | the gem buyer          |
-| Healer               | the auto-healer        |
+| AutoHealer/AutoPath  | the auto-healer        |
 | MAMAS                | where you weigh things |
 | pawn                 |                        |
 | Repair Metal/Leather | equipment repairers    |
@@ -120,11 +120,12 @@ Stat Training are labeled based on the full stat name, ex: Intelligence
 
 #### Other Points of Interest
 
-| Label       | Details                                   |
-|-------------|-------------------------------------------|
-| Citizenship | where to change citizenship               |
-| Depart      | rooms to which players depart after death |
-| Favors      | favor orbs                                |
+| Label       | Details                                                         |
+|-------------|-----------------------------------------------------------------|
+| Citizenship | where to change citizenship                                     |
+| Depart      | rooms to which players depart after death                       |
+| Favors      | favor orbs                                                      |
+| Healer      | General hangout spot for player empaths if it exists on that map|
 
 
 #### Other Points of Interest
